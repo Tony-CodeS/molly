@@ -1,0 +1,6 @@
+C:\Users\pc\source\repos\MollysMopedRental\MollysMopedRental\obj\Debug\net8.0-windows\MollysMopedRental.frmQuote.resources
+C:\Users\pc\source\repos\MollysMopedRental\MollysMopedRental\obj\Debug\net8.0-windows\MollysMopedRental..csproj.GenerateResource.cache
+C:\Users\pc\source\repos\MollysMopedRental\MollysMopedRental\obj\Debug\net8.0-windows\MollysMopedRental..GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\pc\source\repos\MollysMopedRental\MollysMopedRental\obj\Debug\net8.0-windows\MollysMopedRental..AssemblyInfoInputs.cache
+C:\Users\pc\source\repos\MollysMopedRental\MollysMopedRental\obj\Debug\net8.0-windows\MollysMopedRental..AssemblyInfo.cs
+C:\Users\pc\source\repos\MollysMopedRental\MollysMopedRental\obj\Debug\net8.0-windows\MollysMopedRental..csproj.CoreCompileInputs.cache
